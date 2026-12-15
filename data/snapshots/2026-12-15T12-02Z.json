@@ -1,0 +1,32 @@
+{
+ "zaman": "2026-12-15T12:02:16Z",
+ "ozet": {
+  "kp_son": 3.67,
+  "kp_son_zaman": "2026-12-15T09:00:00",
+  "kp_tahmin_max_3gun": 4.0,
+  "ruzgar_hizi_kms": 440.8,
+  "proton_yogunlugu": 1.79,
+  "bz_gsm_nT": -4.77,
+  "bt_nT": 7.39,
+  "iss_enlem": -49.850239001105,
+  "iss_boylam": 149.01968336785,
+  "iss_gorunurluk": "daylight",
+  "bulut_bu_gece_ort": 20.1,
+  "gozlem_durumu": "uygun"
+ },
+ "iss": {
+  "name": "iss",
+  "id": 25544,
+  "latitude": -49.850239001105,
+  "longitude": 149.01968336785,
+  "altitude": 438.33027451451,
+  "velocity": 27526.637244585,
+  "visibility": "daylight",
+  "footprint": 4599.5681641992,
+  "timestamp": 1797336140,
+  "daynum": 2461390.0016204,
+  "solar_lat": -23.279005020109,
+  "solar_lon": 358.1936070391,
+  "units": "kilometers"
+ }
+}
