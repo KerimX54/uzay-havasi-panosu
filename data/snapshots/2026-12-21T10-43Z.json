@@ -1,0 +1,32 @@
+{
+ "zaman": "2026-12-21T10:43:57Z",
+ "ozet": {
+  "kp_son": 1.0,
+  "kp_son_zaman": "2026-12-21T06:00:00",
+  "kp_tahmin_max_3gun": 3.67,
+  "ruzgar_hizi_kms": 353.0,
+  "proton_yogunlugu": 2.05,
+  "bz_gsm_nT": 0.86,
+  "bt_nT": 5.9,
+  "iss_enlem": -0.0077024277036093,
+  "iss_boylam": -157.77445928647,
+  "iss_gorunurluk": "eclipsed",
+  "bulut_bu_gece_ort": 78.1,
+  "gozlem_durumu": "uygun değil"
+ },
+ "iss": {
+  "name": "iss",
+  "id": 25544,
+  "latitude": -0.0077024277036093,
+  "longitude": -157.77445928647,
+  "altitude": 421.80905868554,
+  "velocity": 27565.726013269,
+  "visibility": "eclipsed",
+  "footprint": 4516.6557115354,
+  "timestamp": 1797849842,
+  "daynum": 2461395.9472454,
+  "solar_lat": -23.437120572077,
+  "solar_lon": 18.498363495646,
+  "units": "kilometers"
+ }
+}
